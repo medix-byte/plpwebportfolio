@@ -1,0 +1,110 @@
+/* style.css - Orange and Light Blue themed portfolio styling for Medix Graphics and Film Company */
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  background-color: #fefaf7;
+  color: #2e2e2e;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+header {
+  background: linear-gradient(to right, #ff6600, #00bfff);
+  color: #fff;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #fff;
+  color: #ff6600;
+  padding: 0.7rem 1.5rem;
+  margin: 0.5rem;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e0f6ff;
+  color: #00a2cc;
+}
+
+h2 {
+  color: #ff6600;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+h3 {
+  color: #00a2cc;
+  margin-top: 2rem;
+  font-size: 1.5rem;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+  background-color: #f0f0f0;
+}
+
+ul.social-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+ul.social-links li a {
+  color: #00a2cc;
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid #00a2cc;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+}
+
+ul.social-links li a:hover {
+  background-color: #00a2cc;
+  color: white;
+}
+
+footer {
+  background-color: #e0f6ff;
+  text-align: center;
+  padding: 1.5rem 0;
+  color: #333;
+  font-size: 0.9rem;
+  margin-top: 2rem;
+}
